@@ -1,20 +1,11 @@
-
 /* ==================================================
    ALLURE PRIVÉ
-   JAVASCRIPT — GLOBAL FOUNDATION
-
-   文件：script.js
-   作用：网站互动功能的主要入口
+   JAVASCRIPT — HERO INTERACTIONS
 ================================================== */
 
 
 /* ==================================================
    [01] APP INITIALIZATION — 网站初始化
-
-   位置：JavaScript 文件最顶部
-   作用：
-   - 确认网页已经载入
-   - 为后续互动功能做好准备
 ================================================== */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -26,6 +17,43 @@ document.addEventListener("DOMContentLoaded", () => {
     return;
   }
 
+
+  /* ==================================================
+     [02] MOBILE NAVIGATION — 手机导航菜单
+
+     位置：顶部导航
+     作用：
+     - 点击菜单按钮打开导航
+     - 再次点击关闭导航
+     - 点击链接后自动关闭
+  ================================================== */
+
+  const menuButton = document.querySelector(".mobile-menu-toggle");
+  const navigation = document.querySelector(".main-navigation");
+
+  if (menuButton && navigation) {
+
+    menuButton.addEventListener("click", () => {
+
+      const isOpen = navigation.classList.toggle("is-open");
+
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+
+    });
+
+    navigation.querySelectorAll("a").forEach(link => {
+
+      link.addEventListener("click", () => {
+
+        navigation.classList.remove("is-open");
+        menuButton.setAttribute("aria-expanded", "false");
+
+      });
+
+    });
+
+  }
+
   console.log("ALLURE PRIVÉ — Website initialized.");
 
 });
@@ -33,10 +61,4 @@ document.addEventListener("DOMContentLoaded", () => {
 
 /* ==================================================
    END OF FILE — script.js
-
-   当前版本：
-   - 网站初始化
-   - 主容器检查
-
-   后续互动功能按照编号继续排列。
 ================================================== */
