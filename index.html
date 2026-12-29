@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,10 +7,7 @@
 
   <title>ALLURE PRIVÉ — The Elite Underground</title>
 
-  <meta
-    name="description"
-    content="ALLURE PRIVÉ — An exclusive private club beyond ordinary access."
-  >
+  <meta name="description" content="ALLURE PRIVÉ — Un monde de mystère une connexion unique.">
 
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
@@ -21,23 +17,75 @@
 
   <main id="allure-app">
 
-    <!-- ALLURE PRIVÉ HOMEPAGE -->
-    <section class="homepage-foundation">
+    <!-- =========================================
+         [01] HOMEPAGE HERO — 主页主视觉
+    ========================================== -->
+    <section class="hero-section">
 
-      <div class="brand-identity">
+      <!-- [02] TOP NAVIGATION — 顶部导航 -->
+      <header class="site-header">
 
-        <p class="brand-eyebrow">
-          PRIVATE ACCESS · EST. 2026
-        </p>
+        <a href="#" class="header-logo" aria-label="ALLURE PRIVÉ Home">
+          AP<span>.</span>
+        </a>
 
-        <h1 class="brand-title">
+        <nav class="main-navigation" aria-label="Main navigation">
+          <a href="#home">HOME</a>
+          <a href="#about">ABOUT</a>
+          <a href="#services">SERVICES</a>
+          <a href="#membership">MEMBERSHIP</a>
+          <a href="#contact">CONTACT</a>
+        </nav>
+
+        <button class="mobile-menu-toggle" type="button"
+          aria-label="Open navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+
+      </header>
+
+      <!-- [03] HERO ATMOSPHERE — 背景氛围 -->
+      <div class="hero-overlay"></div>
+      <div class="hero-vignette"></div>
+
+      <!-- [04] HERO CONTENT — 中央品牌内容 -->
+      <div class="hero-content" id="home">
+
+        <div class="hero-monogram" aria-label="AP">
+          <span>A</span><span>P</span>
+        </div>
+
+        <p class="hero-overline">THE WORLD BEYOND ORDINARY</p>
+
+        <h1 class="hero-title">
           ALLURE <span>PRIVÉ</span>
         </h1>
 
-        <p class="brand-subtitle">
-          THE ELITE UNDERGROUND
+        <p class="hero-tagline">
+          Un monde de mystère une connexion unique
         </p>
 
+        <!-- [05] ACCESS BUTTON — 登录入口 -->
+        <a href="login.html" class="access-button">
+          <span>REQUEST ACCESS</span>
+          <span class="access-arrow">↗</span>
+        </a>
+
+        <p class="access-caption">TAP TO ENTER</p>
+
+      </div>
+
+      <!-- [06] SCROLL INDICATOR — 滚动提示 -->
+      <div class="hero-scroll">
+        <span>DISCOVER</span>
+        <span class="scroll-line"></span>
+      </div>
+
+      <!-- [07] HERO FOOTER — 底部装饰文字 -->
+      <div class="hero-footer">
+        <span>EXCLUSIVE BY NATURE</span>
+        <span>EST. 2026</span>
       </div>
 
     </section>
