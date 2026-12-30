@@ -615,7 +615,10 @@ button {
     margin-left: 6%;
     transform: translateY(-100px);
   }
-
+  .hero-overline {
+    font-size: 15px;
+    transform: translateY(-5px);
+  }
   .services-section {
     grid-template-columns: 170px 1fr;
     gap: 20px;
@@ -713,9 +716,10 @@ button {
     white-space: normal;
   }
 
-  .hero-overline {
-    font-size: 8px;
+    .hero-overline {
+    font-size: 10px;
     letter-spacing: .25em;
+    transform: translateY(-3px);
   }
 
   .hero-tagline {
