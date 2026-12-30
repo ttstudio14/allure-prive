@@ -529,28 +529,32 @@ button {
   transform: scale(1.05);
 }
 
+/* 第一张：陪聊 CHAT */
 .service-chat .service-card-image {
-  background:
-    radial-gradient(ellipse at 50% 60%, #39312b, transparent 40%),
-    linear-gradient(145deg, #1d1b19, #080808);
+  background-image: url("./a_moody_cinematic_close_up_still_life_of_a_crysta.png");
+  background-size: cover;
+  background-position: center;
 }
 
+/* 第二张：陪玩 PLAY */
 .service-play .service-card-image {
-  background:
-    radial-gradient(ellipse at 50% 45%, #51483c, transparent 25%),
-    linear-gradient(145deg, #24201b, #070707);
+  background-image: url("./service-play.png");
+  background-size: cover;
+  background-position: center;
 }
 
+/* 第三张：虚拟恋人 */
 .service-lover .service-card-image {
-  background:
-    radial-gradient(ellipse at 50% 50%, #48151c, transparent 35%),
-    linear-gradient(145deg, #211011, #070707);
+  background-image: url("./a_dramatic_moody_close_up_still_life_of_a_single.png");
+  background-size: cover;
+  background-position: center;
 }
 
+/* 第四张：其他服务 */
 .service-others .service-card-image {
-  background:
-    radial-gradient(ellipse at 50% 55%, #4a4138, transparent 35%),
-    linear-gradient(145deg, #201e1b, #070707);
+  background-image: url("./service-others.png");
+  background-size: cover;
+  background-position: center;
 }
 
 .service-card-info {
