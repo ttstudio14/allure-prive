@@ -686,9 +686,7 @@ background-color: #050505;
     min-height: 690px;
     height: 90svh;
     max-height: 850px;
-    background-size: 100% 520px;
-    background-position: 58% top;
-    background-repeat: no-repeat;
+    background-position: 58% -80px;
   }
 
 .hero-content {
