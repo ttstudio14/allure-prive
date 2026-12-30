@@ -674,11 +674,16 @@ button {
     display: none;
   }
 
-  .hero-section {
+    .hero-section {
     min-height: 690px;
     height: 90svh;
     max-height: 850px;
-    background-position: 58% 110px;
+
+    /* 手机专用竖版背景图 */
+    background-image: url("./a_cinematic_moody_high_detail_dark_still_life_sc.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
   }
 
 .hero-content {
