@@ -504,6 +504,18 @@ button {
   z-index: 1;
 }
 
+
+/* 服务卡片：哥特式细银铜装饰边框 */
+.service-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 140' preserveAspectRatio='none'%3E%3Cpath d='M15 0 H85 L87 2 V5 L90 8 L96 10 L98 12 V88 L96 90 L90 92 L87 95 V98 L85 100 H15 L13 98 V95 L10 92 L4 90 L2 88 V12 L4 10 L10 8 L13 5 V2 Z' fill='none' stroke='%23a18b75' stroke-width='.65'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+
+
 .service-card-image {
   position: absolute;
   inset: 0;
