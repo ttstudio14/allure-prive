@@ -1,13 +1,13 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#08090A">
+  <meta name="theme-color" content="#080706">
 
   <title>ALLURE PRIVÉ — The Elite Underground</title>
-
-  <meta name="description" content="ALLURE PRIVÉ — Un monde de mystère une connexion unique.">
+  <meta name="description" content="ALLURE PRIVÉ — A world beyond access.">
 
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
@@ -17,71 +17,203 @@
 
   <main id="allure-app">
 
-    <!-- =========================================
-         [01] HOMEPAGE HERO — 主页主视觉
-    ========================================== -->
-    <section class="hero-section">
+    <!-- [01] TOP HEADER — 顶部品牌导航 -->
+    <header class="site-header">
 
-      <!-- [02] TOP NAVIGATION — 顶部导航 -->
+      <button class="mobile-menu-toggle" type="button"
+        aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-      <!-- [02] TOP NAVIGATION — 右上角顶部导航 -->
-      <header class="site-header">
+      <a href="#home" class="header-logo">
+        ALLURE PRIVÉ
+        <span>THE ELITE UNDERGROUND</span>
+      </a>
 
-        <nav class="main-navigation" aria-label="Main navigation">
-          <a href="#home">HOME</a>
-          <a href="#about">ABOUT</a>
-          <a href="#services">SERVICES</a>
-          <a href="#membership">MEMBERSHIP</a>
-          <a href="#contact">CONTACT</a>
-        </nav>
+      <a href="login.html" class="members-link">
+        <span>✦</span> MEMBERS ONLY
+      </a>
 
-      </header>
+    </header>
 
 
-      <!-- [03] HERO ATMOSPHERE — 背景氛围 -->
+    <!-- [02] HERO — 主视觉区域 -->
+    <section class="hero-section" id="home">
+
       <div class="hero-overlay"></div>
       <div class="hero-vignette"></div>
 
-      <!-- [04] HERO CONTENT — 中央品牌内容 -->
-      <div class="hero-content" id="home">
+      <div class="hero-side-mark">
+        PRIVATE · CLASSIFIED · EXCLUSIVE
+      </div>
+
+      <div class="hero-content">
 
         <div class="hero-monogram" aria-label="AP">
           <span>A</span><span>P</span>
         </div>
 
-        <p class="hero-overline">THE WORLD BEYOND ORDINARY</p>
+        <h1 class="hero-title">ALLURE PRIVÉ</h1>
 
-        <h1 class="hero-title">
-          ALLURE <span>PRIVÉ</span>
-        </h1>
+        <p class="hero-overline">THE ELITE UNDERGROUND</p>
 
-        <p class="hero-tagline">
-          Un monde de mystère une connexion unique
-        </p>
+        <p class="hero-tagline">A WORLD BEYOND ACCESS.</p>
 
-        <!-- [05] ACCESS BUTTON — 登录入口 -->
         <a href="login.html" class="access-button">
-          <span>REQUEST ACCESS</span>
-          <span class="access-arrow">↗</span>
+          <span>ENTER THE NETWORK</span>
+          <span class="access-arrow">→</span>
         </a>
 
-        <p class="access-caption">TAP TO ENTER</p>
-
-      </div>
-
-      <!-- [06] SCROLL INDICATOR — 滚动提示 -->
-      <div class="hero-scroll">
-        <span>DISCOVER</span>
-        <span class="scroll-line"></span>
-      </div>
-
-      <!-- [07] HERO FOOTER — 底部装饰文字 -->
-      <div class="hero-footer">
-        <span>EXCLUSIVE BY NATURE</span>
-        <span>EST. 2026</span>
       </div>
 
     </section>
+
+
+    <!-- [03] ANNOUNCEMENT — 公告栏 -->
+    <section class="announcement-section" id="announcement">
+
+      <div class="announcement-label">
+        <span class="announcement-symbol">✦</span>
+        <span>ANNOUNCEMENT</span>
+      </div>
+
+      <div class="announcement-content">
+        <h2>欢迎来到 ALLURE PRIVÉ。</h2>
+        <p>在这里，所有的秘密都值得被珍藏。</p>
+      </div>
+
+      <a href="#about" class="announcement-link">
+        查看详情 <span>→</span>
+      </a>
+
+    </section>
+
+
+    <!-- [04] SERVICE CATEGORIES — 服务分类 -->
+    <section class="services-section" id="services">
+
+      <div class="services-intro">
+        <p class="section-overline">SERVICE</p>
+        <h2>CATEGORIES</h2>
+
+        <span class="section-ornament">✦</span>
+
+        <p class="services-description">
+          探索属于你的专属服务
+        </p>
+
+        <a href="#services-list" class="outline-button">
+          了解更多 <span>›</span>
+        </a>
+      </div>
+
+      <div class="service-cards" id="services-list">
+
+        <a href="#contact" class="service-card service-chat">
+          <div class="service-card-image"></div>
+          <div class="service-card-info">
+            <h3>陪聊</h3>
+            <p>CHAT</p>
+          </div>
+        </a>
+
+        <a href="#contact" class="service-card service-play">
+          <div class="service-card-image"></div>
+          <div class="service-card-info">
+            <h3>陪玩</h3>
+            <p>PLAY</p>
+          </div>
+        </a>
+
+        <a href="#contact" class="service-card service-lover">
+          <div class="service-card-image"></div>
+          <div class="service-card-info">
+            <h3>虚拟恋人</h3>
+            <p>VIRTUAL LOVER</p>
+          </div>
+        </a>
+
+        <a href="#contact" class="service-card service-others">
+          <div class="service-card-image"></div>
+          <div class="service-card-info">
+            <h3>其他服务</h3>
+            <p>OTHERS</p>
+          </div>
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- [05] BRAND & MEMBERSHIP — 品牌介绍与会员权益 -->
+    <section class="feature-section" id="about">
+
+      <article class="feature-card company-card">
+
+        <div class="feature-card-content">
+          <p class="section-overline">IN GOOD</p>
+          <h2>COMPANY</h2>
+
+          <p>不只是陪伴，更是一种身份</p>
+
+          <a href="#contact" class="outline-button">
+            关于我们 <span>›</span>
+          </a>
+        </div>
+
+      </article>
+
+
+      <article class="feature-card membership-card" id="membership">
+
+        <div class="feature-card-content">
+          <p class="section-overline">MEMBERSHIP</p>
+          <h2>PRIVILEGES</h2>
+
+          <p>尊享 · 专属 · 保密</p>
+
+          <a href="login.html" class="outline-button">
+            加入我们 <span>›</span>
+          </a>
+        </div>
+
+      </article>
+
+    </section>
+
+
+    <!-- [06] BOTTOM NAVIGATION — 底部固定导航 -->
+    <nav class="bottom-navigation" aria-label="Main navigation">
+
+      <a href="#home" class="bottom-nav-item active">
+        <span class="nav-icon nav-home" aria-hidden="true">⌂</span>
+        <span>首页</span>
+      </a>
+
+      <a href="#services" class="bottom-nav-item">
+        <span class="nav-icon nav-profile" aria-hidden="true">♧</span>
+        <span>陪陪档案</span>
+      </a>
+
+      <a href="booking.html" class="bottom-nav-item">
+        <span class="nav-icon nav-booking" aria-hidden="true">▦</span>
+        <span>立即预约</span>
+      </a>
+
+      <a href="login.html" class="bottom-nav-item">
+        <span class="nav-icon nav-member" aria-hidden="true">♕</span>
+        <span>会员中心</span>
+      </a>
+
+      <a href="#contact" class="bottom-nav-item">
+        <span class="nav-icon nav-contact" aria-hidden="true">▢</span>
+        <span>联系我们</span>
+      </a>
+
+    </nav>
 
   </main>
 
