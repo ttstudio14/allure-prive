@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500&display=swap');
 
 /* ==================================================
    ALLURE PRIVÉ
@@ -16,8 +17,10 @@
   --oxblood: #351016;
   --line: rgba(190, 174, 155, .48);
 
+  /* 字体设置 */
   --font-display: "Times New Roman", Georgia, serif;
   --font-brand: "Bodoni Moda", "Didot", "Bodoni MT", serif;
+  --font-chinese: "Noto Serif SC", "Songti SC", serif;
   --font-body: "Arial", sans-serif;
 }
 
@@ -347,7 +350,7 @@ button {
 
 .announcement-content h2 {
   color: var(--ivory);
-  font-family: var(--font-display);
+  font-family: var(--font-chinese);
   font-size: 15px;
   font-weight: 400;
   letter-spacing: .08em;
@@ -425,7 +428,7 @@ button {
 
 .services-description {
   color: rgba(220, 210, 198, .72);
-  font-family: var(--font-display);
+  font-family: var(--font-chinese);
   font-size: 14px;
   letter-spacing: .08em;
   line-height: 1.8;
@@ -568,7 +571,7 @@ button {
 
 .service-card-info h3 {
   color: var(--ivory);
-  font-family: var(--font-display);
+  font-family: var(--font-chinese);
   font-size: 17px;
   font-weight: 400;
   letter-spacing: .08em;
