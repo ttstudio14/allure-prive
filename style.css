@@ -946,8 +946,10 @@ button {
     font-size: 15px;
   }
 
-  .service-card-info p {
-    font-size: 8px;
+    .service-lover .service-card-info p {
+    font-size: 7px;
+    letter-spacing: .08em;
+    white-space: nowrap;
   }
 
   .feature-section {
