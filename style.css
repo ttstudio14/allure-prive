@@ -897,8 +897,9 @@ button {
   }
 
   .services-intro {
-    margin-bottom: 22px;
-  }
+  margin-top: -10px;
+  margin-bottom: 22px;
+}
 
   .section-overline,
   .services-intro h2 {
