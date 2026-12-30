@@ -928,8 +928,8 @@ button {
     gap: 13px;
   }
 
-  .service-card {
-  aspect-ratio: .72;
+.service-card {
+  aspect-ratio: .62;
 }
 
   .service-card-info h3 {
