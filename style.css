@@ -136,7 +136,6 @@ button {
   background: var(--silver);
 }
 
-
 /* ==================================================
    [03] HERO — 主视觉背景
 ================================================== */
@@ -150,13 +149,14 @@ button {
   height: min(100vh, 950px);
   overflow: hidden;
 
-    background-image:
+  /* 原图直接显示，不添加黑色渐层 */
+  background-image:
     url("./a_cinematic_ultra_detailed_dark_luxury_still_life.png");
 
   background-size: 100% auto;
-background-position: center top;
-background-repeat: no-repeat;
-background-color: #050505;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-color: #050505;
 }
 
 .hero-overlay,
@@ -167,23 +167,25 @@ background-color: #050505;
   pointer-events: none;
 }
 
+/* 不使用黑色遮罩 */
 .hero-overlay {
-  background: rgba(0, 0, 0, .12);
+  background: transparent;
 }
 
+/* 保留原本暗角 */
 .hero-vignette {
   box-shadow: inset 0 0 180px 45px rgba(0, 0, 0, .68);
 }
 
+/* 主视觉文字位置恢复 */
 .hero-content {
   position: relative;
   z-index: 2;
-  .hero-overlay {
-  background: transparent;
-}
-
-.hero-vignette {
-  box-shadow: none;
+  width: 55%;
+  max-width: 720px;
+  margin-left: 8%;
+  padding-top: 90px;
+  text-align: left;
 }
 
 .hero-monogram {
