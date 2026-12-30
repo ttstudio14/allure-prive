@@ -682,12 +682,14 @@ background-color: #050505;
     display: none;
   }
 
-.hero-section {
-  min-height: 690px;
-  height: 90svh;
-  max-height: 850px;
-  background-position: 58% 120px;
-}
+  .hero-section {
+    min-height: 690px;
+    height: 90svh;
+    max-height: 850px;
+    background-size: 100% 520px;
+    background-position: 58% top;
+    background-repeat: no-repeat;
+  }
 
 .hero-content {
   width: 75%;
