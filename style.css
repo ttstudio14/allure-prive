@@ -613,7 +613,7 @@ button {
     .hero-content {
     width: 65%;
     margin-left: 6%;
-    transform: translateY(-80px);
+    transform: translateY(-100px);
   }
 
   .services-section {
