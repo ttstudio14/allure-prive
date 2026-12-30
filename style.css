@@ -301,11 +301,19 @@ button {
 
   background:
     linear-gradient(
-      110deg,
-      rgba(8, 8, 9, .98),
-      rgba(19, 17, 17, .96)
-    );
-}
+      
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5, 5, 5, .98) 0%,
+      rgba(5, 5, 5, .82) 48%,
+      rgba(5, 5, 5, .12) 100%
+    ),
+    url("./a_cinematic_ultra_dark_moody_close_up_background.png");
+
+  background-size: cover;
+  background-position: center right;
+  background-repeat: no-repeat;
 
 /* 左侧公告标识 */
 .announcement-label {
