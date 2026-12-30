@@ -929,8 +929,8 @@ button {
   }
 
   .service-card {
-    aspect-ratio: .78;
-  }
+  aspect-ratio: .72;
+}
 
   .service-card-info h3 {
     font-size: 15px;
