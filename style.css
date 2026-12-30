@@ -682,9 +682,11 @@ button {
     gap: 12px;
   }
 
-  .announcement-section {
-    grid-template-columns: 180px 1fr 110px;
-  }
+.announcement-section {
+  grid-template-columns: 180px 1fr 110px;
+  background-size: auto, 55% auto;
+  background-position: center, right center;
+}
 
   .feature-card {
     min-height: 230px;
@@ -806,6 +808,8 @@ button {
     min-height: 100px;
     margin: 24px auto 0;
     padding: 16px 14px;
+    background-size: auto, 85% auto;
+    background-position: center, right center;
   }
 
   .announcement-label {
