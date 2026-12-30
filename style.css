@@ -610,9 +610,10 @@ button {
 
 /* iPad */
 @media (max-width: 1024px) {
-  .hero-content {
+    .hero-content {
     width: 65%;
     margin-left: 6%;
+    transform: translateY(-40px);
   }
 
   .services-section {
@@ -696,7 +697,7 @@ button {
   width: 75%;
   margin-left: 7%;
   padding-top: 0;
-  transform: translateY(20px);
+  transform: translateY(-20px);
 }
 
   .hero-monogram {
