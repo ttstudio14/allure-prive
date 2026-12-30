@@ -796,11 +796,11 @@ button {
   }
 
     .hero-content {
-    width: 75%;
-    margin-left: 7%;
-    padding-top: 70px;
-    transform: none;
-  }
+  width: 75%;
+  margin-left: 7%;
+  padding-top: 100px;
+  transform: none;
+}
 
   .hero-monogram {
     width: 70px;
@@ -898,7 +898,7 @@ button {
 
   .services-intro {
   margin-top: -10px;
-  margin-bottom: 22px;
+  margin-bottom: -18px;
 }
 
   .section-overline,
