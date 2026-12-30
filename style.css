@@ -396,6 +396,8 @@ button {
 
 .services-intro {
   padding-left: 8px;
+  align-self: center;
+  transform: translateY(18px);
 }
 
 .section-overline,
