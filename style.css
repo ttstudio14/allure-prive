@@ -649,11 +649,20 @@ button {
 
 /* iPad */
 @media (max-width: 1024px) {
-    .hero-content {
+      .hero-section {
+    height: auto;
+    min-height: unset;
+    max-height: none;
+    padding: 120px 0 32px;
+    align-items: flex-start;
+  }
+
+  .hero-content {
     width: 65%;
     margin-left: 6%;
-    transform: translateY(-100px);
+    transform: none;
   }
+   
   .hero-overline {
     font-size: 15px;
     transform: translateY(-5px);
@@ -713,12 +722,13 @@ button {
     display: none;
   }
 
-      .hero-section {
-    min-height: 690px;
-    height: 90svh;
-    max-height: 850px;
+        .hero-section {
+    height: auto;
+    min-height: unset;
+    max-height: none;
+    padding: 100px 0 30px;
+    align-items: flex-start;
 
-    /* 手机背景往上移动 */
     background-image: url("./a_cinematic_moody_high_detail_dark_still_life_sc.png");
     background-size: 100% auto;
     background-position: center 0px;
@@ -735,12 +745,12 @@ button {
     box-shadow: inset 0 0 180px 45px rgba(0, 0, 0, .68);
   }
 
-.hero-content {
-  width: 75%;
-  margin-left: 7%;
-  padding-top: 0;
-  transform: translateY(-20px);
-}
+  .hero-content {
+    width: 75%;
+    margin-left: 7%;
+    padding-top: 0;
+    transform: none;
+  }
 
   .hero-monogram {
     width: 70px;
