@@ -678,7 +678,7 @@ button {
     /* 手机背景往上移动 */
     background-image: url("./a_cinematic_moody_high_detail_dark_still_life_sc.png");
     background-size: 100% auto;
-    background-position: center -10px;
+    background-position: center 0px;
     background-repeat: no-repeat;
   }
 
