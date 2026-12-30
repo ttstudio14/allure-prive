@@ -689,11 +689,12 @@ background-color: #050505;
     background-position: 58% center;
   }
 
-  .hero-content {
-    width: 75%;
-    margin-left: 7%;
-    padding-top: 70px;
-  }
+.hero-content {
+  width: 75%;
+  margin-left: 7%;
+  padding-top: 0;
+  transform: translateY(-65px);
+}
 
   .hero-monogram {
     width: 70px;
