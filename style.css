@@ -150,18 +150,7 @@ button {
   height: min(100vh, 950px);
   overflow: hidden;
 
-  background-image:
-    linear-gradient(
-      90deg,
-      rgba(0, 0, 0, .35),
-      rgba(0, 0, 0, .08) 48%,
-      rgba(0, 0, 0, .22)
-    ),
-    linear-gradient(
-      0deg,
-      rgba(0, 0, 0, .55),
-      transparent 40%
-    ),
+    background-image:
     url("./a_cinematic_ultra_detailed_dark_luxury_still_life.png");
 
   background-size: 100% auto;
@@ -189,11 +178,12 @@ background-color: #050505;
 .hero-content {
   position: relative;
   z-index: 2;
-  width: 55%;
-  max-width: 720px;
-  margin-left: 8%;
-  padding-top: 90px;
-  text-align: left;
+  .hero-overlay {
+  background: transparent;
+}
+
+.hero-vignette {
+  box-shadow: none;
 }
 
 .hero-monogram {
