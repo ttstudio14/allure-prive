@@ -898,6 +898,7 @@ button {
 
   .services-intro {
   margin-bottom: 22px;
+  transform: translateY(-10px);
 }
 
   .section-overline,
