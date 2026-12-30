@@ -781,15 +781,14 @@ button {
     font-size: 7px;
   }
 
-
-  /* 手机：保留 iPad 横向公告结构 */
+  /* 手机：公告与 Hero 保持自然间距 */
   .announcement-section {
     grid-template-columns: 105px minmax(0, 1fr) auto;
     align-items: center;
     gap: 12px;
     width: calc(100% - 24px);
     min-height: 100px;
-    margin-top: -300px;
+    margin: 24px auto 0;
     padding: 16px 14px;
   }
 
