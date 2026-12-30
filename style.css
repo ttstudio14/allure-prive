@@ -298,10 +298,7 @@ button {
     0 calc(100% - 18px),
     0 18px
   );
-
-  background:
-    linear-gradient(
-      
+  
   background:
     linear-gradient(
       90deg,
@@ -314,6 +311,7 @@ button {
   background-size: cover;
   background-position: center right;
   background-repeat: no-repeat;
+}
 
 /* 左侧公告标识 */
 .announcement-label {
