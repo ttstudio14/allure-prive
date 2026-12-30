@@ -270,33 +270,51 @@ button {
   writing-mode: vertical-rl;
 }
 
-
 /* ==================================================
-   [04] ANNOUNCEMENT — 公告栏
+   [04] ANNOUNCEMENT — DARK GOTHIC FRAME
 ================================================== */
 
 .announcement-section {
   position: relative;
   z-index: 3;
   display: grid;
-  grid-template-columns: 220px 1fr 150px;
+  grid-template-columns: 220px 1fr 120px;
   align-items: center;
-  gap: 25px;
+  gap: 28px;
   width: calc(100% - 7%);
-  min-height: 82px;
-  margin: -1px auto 0;
-  padding: 14px 24px;
-  border: 1px solid var(--line);
+  min-height: 112px;
+  margin: 24px auto 0;
+  padding: 22px 30px;
+
+  /* 特殊切角外框 */
+  border: 1px solid rgba(160, 150, 140, .38);
+  clip-path: polygon(
+    18px 0,
+    calc(100% - 18px) 0,
+    100% 18px,
+    100% calc(100% - 18px),
+    calc(100% - 18px) 100%,
+    18px 100%,
+    0 calc(100% - 18px),
+    0 18px
+  );
+
   background:
-    linear-gradient(90deg, rgba(0, 0, 0, .96), rgba(15, 11, 10, .92));
+    linear-gradient(
+      110deg,
+      rgba(8, 8, 9, .98),
+      rgba(19, 17, 17, .96)
+    );
 }
 
+/* 左侧公告标识 */
 .announcement-label {
   display: flex;
   align-items: center;
   gap: 12px;
   height: 100%;
-  border-right: 1px solid var(--line);
+  min-height: 60px;
+  border-right: 1px solid rgba(160, 150, 140, .35);
   color: var(--silver);
   font-family: var(--font-display);
   font-size: 11px;
@@ -308,6 +326,17 @@ button {
   font-size: 18px;
 }
 
+/* 中间公告内容 */
+.announcement-content {
+  min-width: 0;
+}
+
+.announcement-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
 .announcement-content h2 {
   color: var(--ivory);
   font-family: var(--font-display);
@@ -316,23 +345,33 @@ button {
   letter-spacing: .08em;
 }
 
-.announcement-content p {
-  margin-top: 7px;
-  color: rgba(220, 210, 198, .65);
-  font-size: 12px;
+.announcement-heading time {
+  color: rgba(190, 180, 170, .55);
+  font-size: 10px;
+  letter-spacing: .12em;
 }
 
+.announcement-content p {
+  margin-top: 9px;
+  color: rgba(220, 210, 198, .65);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* 右侧 MORE */
 .announcement-link {
   justify-self: end;
   color: var(--silver);
   font-family: var(--font-display);
-  font-size: 12px;
-  letter-spacing: .1em;
+  font-size: 11px;
+  letter-spacing: .14em;
+  white-space: nowrap;
 }
 
 .announcement-link span {
   margin-left: 8px;
 }
+
 
 
 /* ==================================================
